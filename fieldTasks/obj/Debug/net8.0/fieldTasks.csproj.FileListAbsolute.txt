@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\fieldTasks\fieldTasks\bin\Debug\net8.0\fieldTasks.exe
+C:\Users\student\source\repos\fieldTasks\fieldTasks\bin\Debug\net8.0\fieldTasks.deps.json
+C:\Users\student\source\repos\fieldTasks\fieldTasks\bin\Debug\net8.0\fieldTasks.runtimeconfig.json
+C:\Users\student\source\repos\fieldTasks\fieldTasks\bin\Debug\net8.0\fieldTasks.dll
+C:\Users\student\source\repos\fieldTasks\fieldTasks\bin\Debug\net8.0\fieldTasks.pdb
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\fieldTasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\fieldTasks.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\fieldTasks.AssemblyInfo.cs
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\fieldTasks.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\fieldTasks.dll
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\refint\fieldTasks.dll
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\fieldTasks.pdb
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\fieldTasks.genruntimeconfig.cache
+C:\Users\student\source\repos\fieldTasks\fieldTasks\obj\Debug\net8.0\ref\fieldTasks.dll
